@@ -1,0 +1,119 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: #fff;
+    background: linear-gradient(to right, #1a1a40, #4e54c8);
+
+}
+.carrusel {
+  width: 80%;
+  max-width: 600px;
+  margin: auto;
+  overflow: hidden; /* Oculta lo que sobresale */
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+}
+
+.slides {
+  display: flex;
+  width: 300%;  /* 100% por cada imagen */
+  animation: mover 9s infinite;
+}
+
+.slides img {
+  width: 100%;
+  flex: 1;
+}
+
+@keyframes mover {
+  0%   { transform: translateX(0%); }
+  33%  { transform: translateX(-100%); }
+  66%  { transform: translateX(-200%); }
+  100% { transform: translateX(0%); }
+}
+
+/* Encabezado */
+header {
+    background-color: #00000080;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    color: #FFD700;
+}
+
+header p {
+    font-size: 1.2em;
+    color: #ccc;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffffff10;
+}
+
+.hero h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 25px auto;
+    font-size: 1.1em;
+}
+
+.btn {
+    background-color: #FFD700;
+    color: #1a1a40;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #e6c200;
+}
+
+/* Info Section */
+.info {
+    background-color: #ffffff15;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.info h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+}
+
+.info p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Footer */
+footer {
+    background-color: #00000050;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 0.9em;
+}
+
+footer h4 {
+    margin-bottom: 10px;
+    color: #FFD700;
+}
